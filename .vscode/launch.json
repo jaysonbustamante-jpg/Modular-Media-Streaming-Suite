@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "lab2.Main",
+            "projectName": "ITPE130-LAB2_39b4bd68"
+        },
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            "mainClass": "lab2.Main",
+            "projectName": "ITPE130-LAB2",
+            "classPaths": [
+                "bin"
+            ]
+        }
+    ]
+}
